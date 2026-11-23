@@ -47,11 +47,11 @@ open reports/git-almanac/index.html
 
 By default Git Almanac counts each commit object reachable from `HEAD` once, excludes merge commits, preserves each exact raw Git `Name <email>` identity without guessing equivalence, groups by author date in the local timezone, and covers the 365 local calendar dates ending today. `--author`, `--path`, `--ref`, `--since`, `--until`, `--date`, and `--include-merges` make every deviation explicit.
 
-Contributor percentages describe the selected commit history; they are not productivity scores. The durable behaviour contract lives in the [Git Almanac Specification](docs/specs/git-almanac.md), with product decisions in [Decision Records](docs/decisions/README.md).
+Contributor percentages describe the selected commit history; they are not productivity scores. The durable behaviour contract lives in the [Git Almanac Specification](docs/specs/git-almanac.md), with product decisions in [Decision Records](docs/decisions/_index.md).
 
 ## Guides
 
-[Guides](docs/guides/README.md) are grouped by audience: [user guides](docs/guides/user/README.md) for installing, inspecting, reporting, and troubleshooting, and [developer guides](docs/guides/developer/README.md) for local development, the definition of done, and releasing.
+[Guides](docs/guides/_index.md) are grouped by audience: [user guides](docs/guides/user/README.md) for installing, inspecting, reporting, and troubleshooting, and [developer guides](docs/guides/developer/README.md) for local development, the definition of done, and releasing.
 
 ## Why Git Almanac
 
