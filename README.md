@@ -51,7 +51,7 @@ Contributor percentages describe the selected commit history; they are not produ
 
 ## Guides
 
-[Guides](docs/guides/_index.md) are grouped by audience: [user guides](docs/guides/user/README.md) for installing, inspecting, reporting, and troubleshooting, and [developer guides](docs/guides/developer/README.md) for local development, the definition of done, and releasing.
+[Guides](docs/guides/_index.md) are grouped by audience: [user guides](docs/guides/user/_index.md) for installing, inspecting, reporting, and troubleshooting, and [developer guides](docs/guides/developer/_index.md) for local development, the definition of done, and releasing.
 
 ## Why Git Almanac
 

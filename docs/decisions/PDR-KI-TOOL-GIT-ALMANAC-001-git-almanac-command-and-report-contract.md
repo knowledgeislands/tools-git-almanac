@@ -1,11 +1,11 @@
 ---
-id: PDR-KI-TOOL-GIT-ALMANAC-001
+ki-id: PDR-KI-TOOL-GIT-ALMANAC-001
 title: 'Git Almanac command and report contract'
 date: 2026-10-05
-status: current
-decision_type: product
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/pdr
-decision_depends_on: ["GDR-KI-TOOL-GIT-ALMANAC-001"]
+ki-status: current
+ki-decision-type: product
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/pdr
+ki-decision-depends-on: ["GDR-KI-TOOL-GIT-ALMANAC-001"]
 ---
 
 # PDR-KI-TOOL-GIT-ALMANAC-001: Git Almanac command and report contract

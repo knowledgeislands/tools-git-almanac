@@ -8,8 +8,8 @@ Start with the audience you belong to.
 
 ## Using Git Almanac
 
-[User guides](user/README.md) are for anyone running `git almanac` against a repository. They cover installing a release or linking a checkout, everyday inspection and export, maintaining the managed static report, and recovering when a command refuses to do what you asked.
+[User guides](user/_index.md) are for anyone running `git almanac` against a repository. They cover installing a release or linking a checkout, everyday inspection and export, maintaining the managed static report, and recovering when a command refuses to do what you asked.
 
 ## Changing Git Almanac
 
-[Developer guides](developer/README.md) are for anyone changing this repository. They cover preparing a checkout and running the complete gate, the delivery boundary a change satisfies before review, and publishing an immutable release.
+[Developer guides](developer/_index.md) are for anyone changing this repository. They cover preparing a checkout and running the complete gate, the delivery boundary a change satisfies before review, and publishing an immutable release.
