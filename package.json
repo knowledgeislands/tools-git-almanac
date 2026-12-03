@@ -57,7 +57,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json && chmod +x dist/cli/cli.js",
     "clean": "rm -rf dist node_modules",
-    "ki:deps:update": "bun update --latest",
+    "ki:deps:update": "bun update --latest --recursive",
     "ki:tools:lint-man": "mandoc -T lint man/git-almanac.1",
     "prepare": "git config core.hooksPath .githooks && bun install --frozen-lockfile --cwd tooling/depcruise",
     "test": "vitest run",
