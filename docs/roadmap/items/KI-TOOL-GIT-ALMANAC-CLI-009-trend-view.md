@@ -22,7 +22,7 @@ Git Almanac shows activity over time at the level of a single repository or of a
 
 ## Context
 
-Kris asked for this on 31 October 2026 (ALMANAC-TREND, [legacy line](https://github.com/krisb/ki-cairn-store/blob/b759e7b4506da8df0c4ca680f577bae82f7cfe57/work-legacy/batch-01-initial/ki/ki.sop.tools/folded/ki.prj.tools-burndown/messages.md?plain=1#L63)): Git Almanac to work "at a single Git repo level, or ... on a single user level", each existing calendar grid or a line graph on the same spacing, captured in tools-git-almanac and planned with him. At 0.2.0 (3218a8c) the tool draws calendars, authors and contributors for one repository, filtered by `--author`, `--path` and dates, with no trend view. Captured as triage from the ki.tools reset map ([4.1](https://github.com/krisb/ki-cairn-store/blob/d28c5faeca6ddcf069354dea49e8a645a37d7efb/work/ki/ki.tools/13-reset-map.change.md#41-kisoptools-legacy-10), N12).
+Kris asked for this ([legacy line](https://github.com/krisb/ki-cairn-store/blob/b759e7b4506da8df0c4ca680f577bae82f7cfe57/work-legacy/batch-01-initial/ki/ki.sop.tools/folded/ki.prj.tools-burndown/messages.md?plain=1#L63)): Git Almanac to work "at a single Git repo level, or ... on a single user level", each existing calendar grid or a line graph on the same spacing, captured in tools-git-almanac and planned with him. At 0.2.0 (3218a8c) the tool draws calendars, authors and contributors for one repository, filtered by `--author`, `--path` and dates, with no trend view. Captured as triage from the ki.tools reset map ([4.1](https://github.com/krisb/ki-cairn-store/blob/d28c5faeca6ddcf069354dea49e8a645a37d7efb/work/ki/ki.tools/13-reset-map.change.md#41-kisoptools-legacy-10), N12).
 
 ## Boundary
 
