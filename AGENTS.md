@@ -14,3 +14,7 @@ Use the [definition of done](docs/guides/developer/definition-of-done.md) for Al
 - Keep collection, normalization, statistics, and rendering separate.
 - Drive tests through the in-process CLI seam and temporary Git repositories.
 - Keep the inspected repository read-only and perform no network requests.
+
+## Working contract
+
+- Develop `tools-git-almanac` only in a linked worktree. Under `ki-git`, fast-forward verified changes into the primary `main` checkout so every session runs committed code; keep its `src/` free of uncommitted changes.
