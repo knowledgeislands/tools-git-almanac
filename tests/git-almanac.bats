@@ -15,5 +15,5 @@ setup() {
   fi
   run env PATH=/usr/bin:/bin "$ENTRY" --version
   [ "$status" -eq 0 ]
-  [[ "$output" =~ [0-9]+\.[0-9]+\.[0-9]+ ]]
+  [[ "$output" =~ [0-9]+\.[0-9]+\.[0-9]+ ]] || false
 }
