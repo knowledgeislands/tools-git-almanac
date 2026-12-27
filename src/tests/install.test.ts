@@ -129,12 +129,13 @@ esac
 `
   )
   chmodSync(join(commands, 'curl'), 0o755)
+  const { PATH: inheritedPath = '' } = process.env
   return {
     root,
     assets,
     env: {
       ...process.env,
-      PATH: `${commands}:${process.env['PATH'] ?? ''}`,
+      PATH: `${commands}:${inheritedPath}`,
       ALMANAC_TEST_ASSETS: assets,
       GIT_ALMANAC_VERSION: '',
       GIT_ALMANAC_INSTALL_DIR: join(root, 'installed/bin'),

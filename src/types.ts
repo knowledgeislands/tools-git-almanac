@@ -118,15 +118,7 @@ export interface HistoryOptions {
 }
 
 export type ConfigurableOption =
-  | 'author'
-  | 'paths'
-  | 'ref'
-  | 'since'
-  | 'until'
-  | 'date'
-  | 'includeMerges'
-  | 'metric'
-  | 'theme'
+  'author' | 'paths' | 'ref' | 'since' | 'until' | 'date' | 'includeMerges' | 'metric' | 'theme'
 
 export interface HistoryRequest {
   options: HistoryOptions
