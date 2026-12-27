@@ -6,12 +6,13 @@ ki-project: tools-burndown
 ki-priority: low
 ki-size: m
 ki-assignee: work/ki.tools
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-26T02:55:00Z
-ki-updated-at: 2026-12-03T07:19:08Z
+ki-updated-at: 2026-12-27T13:15:30Z
 ---
 
 # KI-TOOL-GIT-ALMANAC-CLI-009: Trend view
@@ -28,6 +29,10 @@ Kris asked for this ([legacy line](https://github.com/krisb/ki-cairn-store/blob/
 
 - **In:** a trend view for one repository and for one author, aligned with the calendar grid, in the text, SVG, HTML and JSON outputs as planning decides.
 - **Out:** aggregating across repositories or a forge; any network request.
+
+## Cancelled
+
+Declined: this work is not carried forward.
 
 ## Discussion
 
